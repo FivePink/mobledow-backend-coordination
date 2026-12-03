@@ -1,7 +1,6 @@
 ---
 name: 后端小步
 about: 主导拆解后的有限任务；不用于绕过总纲派工
-labels: status:planning
 ---
 
 ## 目标
